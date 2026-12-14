@@ -51,7 +51,7 @@ Receipts 的出发点是：**AI 帮你掌握信息，而不是替你做全部判
 Receipts 面向**电脑端支持 MCP 的 AI agent**，例如 Codex、Claude Desktop、Claude Code、Cursor。只需要 [Node.js 22.13+](https://nodejs.org)，不需要 API key、账号或数据库服务。
 
 ```bash
-git clone https://github.com/deimos6677/telegram-search-mcp.git receipts
+git clone https://github.com/deimos6677/Receipts.git receipts
 cd receipts
 npm install
 npm run setup
@@ -102,7 +102,7 @@ npm run import -- ~/Downloads     # 文件、文件夹、zip 都可以，格式�
 
 ## 开发历程与 AI 协助
 
-项目原名 `telegram-search-mcp`，v0.2 于 2026-11-25 首次公开发布。标签 [`pre-sprint-2026-12-08`](https://github.com/deimos6677/telegram-search-mcp/tree/pre-sprint-2026-12-08) 标记的是参赛冲刺前的状态，之后的 Discord、WhatsApp、Telegram Desktop 导入，`verify_citations`，多语言分词，演示数据集和评测都是冲刺期间完成的。
+项目原名 `telegram-search-mcp`，v0.2 于 2026-11-25 首次公开发布。标签 [`pre-sprint-2026-12-08`](https://github.com/deimos6677/Receipts/tree/pre-sprint-2026-12-08) 标记的是参赛冲刺前的状态，之后的 Discord、WhatsApp、Telegram Desktop 导入，`verify_citations`，多语言分词，演示数据集和评测都是冲刺期间完成的。
 
 使用过的 AI 工具：DeepSeek V4.1 Flash（早期规划），OpenAI GPT-6.2 Sol / Astra 与 Google Gemini 4 Neon（v0.2 迭代），冲刺期间由 Claude（Claude Code）结对编程，它参与编写的提交都带有共同作者署名。
 

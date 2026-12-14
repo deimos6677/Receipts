@@ -77,7 +77,7 @@ Receipts is built for **desktop AI agents that speak MCP**: Codex, Claude Deskto
 You need [Node.js 22.13+](https://nodejs.org) and nothing else: no API keys, no accounts, no database server.
 
 ```bash
-git clone https://github.com/deimos6677/telegram-search-mcp.git receipts
+git clone https://github.com/deimos6677/Receipts.git receipts
 cd receipts
 npm install
 npm run setup
@@ -281,7 +281,7 @@ examples/demo/    synthetic multi-platform dataset
 ## History & AI assistance
 
 Receipts started as `telegram-search-mcp`; v0.2 (Telegram + X search over a read-only MCP server) was first published on 2026-11-25.
-Tag [`pre-sprint-2026-12-08`](https://github.com/deimos6677/telegram-search-mcp/tree/pre-sprint-2026-12-08) marks the state before the AI OpenBuild sprint.
+Tag [`pre-sprint-2026-12-08`](https://github.com/deimos6677/Receipts/tree/pre-sprint-2026-12-08) marks the state before the AI OpenBuild sprint.
 Everything after it was built during the sprint: Discord, WhatsApp and Telegram Desktop sources,
 `verify_citations`, the grounded-answer protocol, the multilingual tokenizer, the demo dataset and the eval.
 

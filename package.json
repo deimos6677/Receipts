@@ -1,5 +1,5 @@
 {
-  "name": "telegram-search-mcp",
+  "name": "receipts",
   "version": "0.3.0",
   "description": "Receipts: local-first, read-only MCP server that lets your AI search your own Telegram, Discord, WhatsApp and X exports, and machine-verifies every quote it shows you.",
   "type": "module",
